@@ -1,6 +1,6 @@
 # dcit26-compilation
 Compilation of the DCIT 26 Lab Activities
-* BSCS 3-5
+BSCS 3-5
 ## Snacks
 * https://snack.expo.dev/@ninsss/cruz_lab1
 * https://snack.expo.dev/@ninsss/cruz_lab2
